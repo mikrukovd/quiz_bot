@@ -2,6 +2,11 @@
 
 Бот-викторина для Telegram и VK: присылает случайный вопрос, проверяет ответ и считает правильные ответы. Вопросы лежат в `questions.json`, текущий вопрос и счёт хранятся в Redis.
 
+Боты:
+
+- Telegram: https://t.me/dialog_flow_test_md_bot
+- VK: https://vk.ru/club240564467
+
 Требуется Python 3.10+ и Redis (адрес задаётся в `REDIS_URL`, по умолчанию `redis://localhost:6379/0`).
 
 ## Настройка `.env`
