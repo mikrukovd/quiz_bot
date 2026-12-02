@@ -15,7 +15,7 @@ from telegram.ext import (
     Updater,
 )
 
-from answers import is_correct
+from check_answer import is_correct
 
 logger = logging.getLogger(__name__)
 
